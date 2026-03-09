@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "performance-monitoring-2a162",
+  "private_key_id": "7b81eaf3c2d25c89c93c80f29ea113341b1f0a2c",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQCz2+1CmuteJgig\no2pYtNBROXyU4GcPgoUYP4T3yTVwDl7diwjFZ8iZSpLGLXmIu5/K7/saFiQLk5qa\nzLuMtGxPKAq/+oviOuCjf3nRsBO24ZmYjWPHi2w825PeCjHLSbNwAt3/lVm7KMof\n77pzNIFZvxZ5WqTXwYXYGQXR86dph1QqNoLBy/v2BRqY4nrN0pqH2yF7op0Ji2VH\ntjXl2FKBwH0/KSkOtdY4PQeTbrMkgS3fm3tr9GhQ7nlTUEoxKScHq5KFa3r7pQeD\nwB1mbdx+ueD3XRg/PPWBrPmoZzsgv0JjvGrrnhATpoe2xKZQdN5DmEX5f5ieyBTc\nK6Fp4ia5AgMBAAECggEABxLJviPV+9bmrsKegEYw8/DQO6tzm8JYHHMEqX+jqiuD\nT/0tNCF3wlrF2PHMfmcg/dv53E9gmlMmWM4sCUWTOODsEBuSlfjkASoWdWISWs/j\nUk+R/zTP5ewD+oIch50qms4e3I1YGqppAJNVM6PhLmr7peKKg+Qb5AeTGTjjrZyD\ny7u4gBfAVgyc8WK0bQVMPOFHasBeEowJDwhPy+pLq0FVo6GOnwxXbeUOdvm0EGyk\nKYIRx/OogN6zwYlrgn9TpGksqVow8eXxKvG+RGvvDEej3Eg9Rj5R0tCHLMyZn50+\nCL4dYrcNL0OseFj6D15GN7WbIm5h+MiS4qHpkxRn/QKBgQDYjzLQQUNp2Q93ocLb\nGnmoUNQugjBvHonvXrikw2F469a4EdKyD6MYjdyvI9I1aH5PK1IMYvMTCpwXi81k\nOiOkUryFXrlPnKP/07EkEoq+7AFl5cHQlxP6MbB/LUg616VO/NQAvBYMhVTyCDlA\n92xdex0oNBpFh1zC6Hz1W0HTzwKBgQDUnaAC7x3fgcyYp9Fay95QVmHhoRaPSOWR\n0E0fkFkiLVfzrzch7xr/PHmJzBsWNI+xsfq4RnariRt4+k73dE5rye3uhtE/msn6\nRTGY8kAtEQNv7qd2IfkFXuPJjQCGpp6BR3d4OizdC8zLN0AqnMyXeHZiUklVozbo\n02bmM+UW9wKBgH6N+LkBWr8RrVtROglHCI+XZNglFt7pLtynMyp+T4kV8a4yJDoQ\nr1RbGvty6JZzkVT80P8SGFEpYxzTg10uKMQP4cHjIFJpDOIlOSEGgPSgARUmVsRq\nda9BuI4pzUst2Jo3YEFpqUz54jFrIuJXdYmPt/NVt4CoYUo6CURtZyO7AoGBAIkx\nwRvDkkI0LoJe36+4F5c9dmGyoa0Ju+EwSWPRsEJmgfdjm67Q7FnAeyiYxO26MvLV\nxtP72/1qNokE88mniibxoQ+mfQWO60AMQCnSP+kUrmQe2n5XA6ochd37l1hL0cHY\nDNZOq75jK94Bo+0bSsV+3N0q/dk9vWPVbfOjjvMXAoGBALFJ89W0c4/kuzjeQElK\nvAzu+5iXDpAsRQRrwNXJYn6OkZg3GCv5nPqo1Oo2VBeqpirwg5wjFzBbKAqlhAlm\n6RwVnYrF0Pw+oqsR3MdvO7vR7T7isqw1QzQSpNG2HwAjSxfoGkL7pNVpPcvXvH+R\nkkzqFmpTl9RvUcxH/E0DG7EI\n-----END PRIVATE KEY-----\n",
+  "client_email": "firebase-adminsdk-fbsvc@performance-monitoring-2a162.iam.gserviceaccount.com",
+  "client_id": "116455149997511505428",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-fbsvc%40performance-monitoring-2a162.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
